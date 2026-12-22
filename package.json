@@ -1,0 +1,63 @@
+{
+  "name": "@iivanpopov/oxfmt",
+  "version": "0.1.0",
+  "description": "Opinionated shareable Oxfmt configuration for Vite+ and standalone Oxfmt",
+  "keywords": [
+    "formatter",
+    "oxc",
+    "oxfmt",
+    "oxfmt-config",
+    "vite-plus"
+  ],
+  "license": "ISC",
+  "author": "Ivan Popov <iivanpopov@proton.me>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iivanpopov/oxfmt.git"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "vp pack",
+    "fmt": "vp fmt",
+    "lint": "vp lint",
+    "check": "vp check",
+    "test": "vp test run",
+    "test:watch": "vp test watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm build",
+    "prepare": "lefthook install --reset-hooks-path"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "lefthook": "^2.3.3",
+    "typescript": "^7.1.2",
+    "vite-plus": "^1.11.1"
+  },
+  "peerDependencies": {
+    "oxfmt": ">=0.70.0",
+    "vite-plus": ">=1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "oxfmt": {
+      "optional": true
+    },
+    "vite-plus": {
+      "optional": true
+    }
+  },
+  "packageManager": "pnpm@11.20.0"
+}
