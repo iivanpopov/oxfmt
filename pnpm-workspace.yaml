@@ -4,3 +4,6 @@ overrides:
 
 allowBuilds:
   lefthook: true
+
+minimumReleaseAgeExclude:
+  - "@iivanpopov/lefthook@0.1.0"
