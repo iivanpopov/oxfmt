@@ -1,6 +1,6 @@
 import type { OxfmtConfig, SortImportsConfig, SortTailwindcssConfig } from "oxfmt"
 
-export type { OxfmtConfig }
+export type { OxfmtConfig } from "oxfmt"
 
 export const DEFAULT_IGNORE_PATTERNS = ["**/dist/**", "**/gen/**", "**/generated/**"] as const
 
@@ -99,7 +99,7 @@ export const oxfmt = (overrides: OxfmtConfig = {}): OxfmtConfig => {
     ...rest,
     ignorePatterns: mergeIgnorePatterns(ignorePatterns),
     sortImports: mergeSortImports(sortImports),
-    ...(resolvedTailwind !== undefined ? { sortTailwindcss: resolvedTailwind } : {}),
+    ...(resolvedTailwind === undefined ? {} : { sortTailwindcss: resolvedTailwind }),
   }
 }
 
