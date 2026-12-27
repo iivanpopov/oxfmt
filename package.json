@@ -9,6 +9,10 @@
     "oxfmt-config",
     "vite-plus"
   ],
+  "homepage": "https://github.com/iivanpopov/oxfmt#readme",
+  "bugs": {
+    "url": "https://github.com/iivanpopov/oxfmt/issues"
+  },
   "license": "ISC",
   "author": "Ivan Popov <iivanpopov@proton.me>",
   "repository": {
