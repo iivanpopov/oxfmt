@@ -8,10 +8,6 @@ export default defineConfig({
     entry: ["src/index.ts"],
     format: "esm",
     dts: true,
-    deps: {
-      alwaysBundle: ["oxfmt"],
-      onlyBundle: ["oxfmt"],
-    },
     clean: true,
     platform: "neutral",
     fixedExtension: false,
