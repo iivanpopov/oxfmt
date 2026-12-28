@@ -1,6 +1,6 @@
 {
   "name": "@iivanpopov/oxfmt",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Opinionated shareable Oxfmt configuration for Vite+ and standalone Oxfmt",
   "keywords": [
     "formatter",
